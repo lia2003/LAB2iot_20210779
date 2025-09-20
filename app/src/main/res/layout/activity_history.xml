@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- contenedor principal: fondo y tipografía base -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tc_bg"
+    android:fontFamily="sans-serif">
+
+    <!-- header superior con color terracota y bordes inferiores redondeados -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:background="@drawable/bg_header">
+
+        <!-- título centrado al fondo del header -->
+        <TextView
+            android:text="Historial"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/tc_onPrimary"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="18dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </FrameLayout>
+
+    <!-- lista que ocupa todo el espacio restante gracias a layout_weight -->
+    <ListView
+        android:id="@+id/listHistory"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="0dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp"/>
+
+    <!-- botón estilo píldora centrado, con icono y color personalizado -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnReplay"
+        style="@style/Widget.Material3.Button"
+        android:text="  Volver a Jugar"
+        android:textAllCaps="false"
+        android:fontFamily="sans-serif-medium"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="18dp"
+        app:cornerRadius="26dp"
+        app:backgroundTint="@color/tc_warn"
+        android:textColor="@android:color/white"
+        app:icon="@drawable/ic_replay_24"
+        app:iconPadding="8dp"
+        app:iconGravity="textStart"/>
+</LinearLayout>

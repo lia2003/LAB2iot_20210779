@@ -1,0 +1,5 @@
+<resources>
+    <!-- En noche puedes heredar también de DayNight o dejar Light si no quieres oscuro -->
+    <style name="Base.Theme.Lab2_20210779" parent="Theme.Material3.DayNight.NoActionBar"/>
+    <style name="Theme.Lab2_20210779" parent="Base.Theme.Lab2_20210779"/>
+</resources>

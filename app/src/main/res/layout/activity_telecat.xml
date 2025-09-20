@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- pantalla de juego: contenedor desplazable con fondo -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/tc_bg">
+
+    <!-- columna principal para todo el contenido -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif">
+
+        <!-- header superior con color y esquinas redondeadas (bg_header) -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:background="@drawable/bg_header">
+
+            <!-- título centrado al fondo del header -->
+            <TextView
+                android:id="@+id/headerTitle"
+                android:text="¿Listo? Diviértete!"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/tc_onPrimary"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="18dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </FrameLayout>
+
+        <!-- chip centrado que muestra la etiqueta y el tiempo restante -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:translationY="-14dp">
+
+            <!-- contenedor del chip con fondo y padding -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_timer"
+                android:paddingStart="18dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- texto "Tiempo restante" -->
+                <TextView
+                    android:id="@+id/txtTimerLabel"
+                    android:text="Tiempo restante"
+                    android:textStyle="bold"
+                    android:textColor="@color/tc_textDark"
+                    android:fontFamily="sans-serif-medium"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <!-- separador -->
+                <View android:layout_width="12dp" android:layout_height="0dp"/>
+
+                <!-- ícono de reloj con compat y tinte -->
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    app:srcCompat="@drawable/ic_timer_24"
+                    app:tint="@color/tc_textDark"/>
+
+                <!-- valor del contador mm:ss -->
+                <TextView
+                    android:id="@+id/txtTiempo"
+                    android:text="00:12"
+                    android:textStyle="bold"
+                    android:textColor="@color/tc_textDark"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- pequeño espacio -->
+        <View android:layout_width="0dp" android:layout_height="6dp"/>
+
+        <!-- badge centrado que indica la cantidad configurada -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/txtCantidad"
+                android:text="Cantidad = 3"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:background="@drawable/bg_badge_outline"
+                android:textColor="@color/tc_textDark"
+                android:fontFamily="sans-serif-medium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- divisor fino -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/tc_divider"/>
+
+        <!-- título de la sección central -->
+        <TextView
+            android:id="@+id/txtSeccion"
+            android:text="Telecat!"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/tc_textDark"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- otro divisor -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="10dp"
+            android:background="@color/tc_divider"/>
+
+        <!-- imagen del gato (cargada con Glide desde la Activity) -->
+        <ImageView
+            android:id="@+id/imageCat"
+            android:layout_width="280dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="14dp"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true"/>
+
+        <!-- espacio antes del botón -->
+        <View android:layout_width="0dp" android:layout_height="18dp"/>
+
+        <!-- botón principal para pasar al historial al terminar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSiguiente"
+            style="@style/Widget.Material3.Button"
+            android:text="Siguiente"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-medium"
+            android:enabled="false"
+            android:layout_width="160dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            app:cornerRadius="26dp"
+            app:backgroundTint="@color/tc_warn"
+            android:textColor="@android:color/white"
+            android:insetTop="10dp"
+            android:insetBottom="10dp"/>
+
+        <!-- espacio inferior -->
+        <View android:layout_width="0dp" android:layout_height="18dp"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Terracota encabezado -->
+    <color name="tc_primary">#C86A5A</color>
+    <color name="tc_onPrimary">#FFFFFF</color>
+    <color name="tc_onPrimary_70">#B3FFFFFF</color>
+
+    <!-- Tarjeta crema -->
+    <color name="tc_cream">#F0EADC</color>
+
+    <!-- Texto y contornos -->
+    <color name="tc_textDark">#2B2B2B</color>
+    <color name="tc_outline">#C9C5BD</color>
+
+    <!-- Botones -->
+    <color name="tc_warn">#E45B4F</color>
+    <color name="tc_disabled">#B7B7B7</color>
+    <!-- Fondo general lavanda muy claro -->
+    <color name="tc_bg">#F7F3F7</color>
+    <color name="tc_textMuted">#6B6B6B</color>
+
+
+    <!-- Textos / líneas -->
+    <color name="tc_divider">#E0DEE6</color>
+
+    <!-- Chip de tiempo -->
+    <color name="tc_chip_bg">#E9DEBF</color>
+
+</resources>
